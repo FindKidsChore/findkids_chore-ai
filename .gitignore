@@ -1,0 +1,12 @@
+.idea/
+
+# 1. Bỏ qua các thư mục dữ liệu và môi trường ảo
+.venv/
+raw_datasets/
+merged_dataset/
+
+# 2. Bỏ qua toàn bộ thư mục kết quả huấn luyện
+runs/
+!runs/detect/household_chores_v1/weights/best.pt   # <-- NGOẠI LỆ: Giữ lại file trọng số
+
+yolov8n.pt

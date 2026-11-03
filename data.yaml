@@ -1,0 +1,20 @@
+names:
+  - bed_made
+  - bed_unmade
+  - tidy_room
+  - messy_room
+  - folded_clothes
+  - unfolded_clothes
+  - tidy_desk
+  - messy_desk
+  - pet_bowl_full
+  - pet_bowl_empty
+  - washed_dishes
+  - unwashed_dishes
+  - trash_taken_out
+  - trash_not_taken_out
+nc: 14
+train: train/images
+val: valid/images
+test: test/images
+
